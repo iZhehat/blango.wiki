@@ -1,3 +1,3 @@
 <ul>
-<li>test</li>
+<li> <a href="/blango/wiki/about"> test</a></li>
 </ul>
